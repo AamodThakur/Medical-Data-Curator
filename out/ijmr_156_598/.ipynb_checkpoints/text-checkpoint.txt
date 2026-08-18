@@ -1,0 +1,120 @@
+[page 1]
+Indian J Med Res 156, October & November 2022, pp 598-607 DOI: 10.4103/ijmr.ijmr_1821_22
+
+Quick Response Code:
+
+Cancer incidence estimates for 2022 & projection for 2025: Result from National Cancer Registry Programme, India
+
+Krishnan Sathishkumar, Meesha Chaturvedi, Priyanka Das, S. Stephen & Prashant Mathur
+
+National Centre for Disease Informatics & Research, Indian Council of Medical Research, Bengaluru, Karnataka, India
+
+Received August 20, 2022
+
+Background & objectives: Information on recent cancer statistics is important for planning, monitoring and evaluating cancer control activities. This article aims to provide an update on the cancer incidence estimates in India by sex, age groups and anatomical sites for the year 2022.
+
+Methods: The National Cancer Registry Programme Report 2020, reported the cancer incidence from 28 Population-Based Cancer Registries (PBCRs) for the years 2012-2016. This was used as the basis to calculate cancer estimates in India. Information pertaining to the population at risk was extracted from the Census of India (2001 and 2011) for the estimation of age–sex stratified population. PBCRs were categorised into the respective State and regions of the country to understand the epidemiology of cancer. The age-specific incidence rate for each specific anatomical site of cancer was applied to the estimated population to derive the number of cancer cases in India for 2022.
+
+Results: The estimated number of incident cases of cancer in India for the year 2022 was found to be 14,61,427 (crude rate:100.4 per 100,000). In India, one in nine people are likely to develop cancer in his/her lifetime. Lung and breast cancers were the leading sites of cancer in males and females, respectively. Among the childhood (0-14 yr) cancers, lymphoid leukaemia (boys: 29.2% and girls: 24.2%) was the leading site. The incidence of cancer cases is estimated to increase by 12.8 per cent in 2025 as compared to 2020.
+
+Interpretation & conclusions: The cancer incidence is continuing to increase in India. The new estimates will be helpful in planning cancer prevention and control activities through the intervention of early detection, risk reduction and management.
+
+Key words Cancer - estimates - incidence - India - National Cancer Registry Programme - projection
+
+According to the Global Cancer Observatory (GLOBOCAN) estimates, there were 19.3 million incident cancer cases worldwide for the year 20201. India ranked third after China and the United States of America2. GLOBOCAN predicted that cancer cases in
+
+India would increase to 2.08 million, accounting for a rise of 57.5 per cent in 2040 from 20202.
+
+Planning, monitoring and evaluation of cancer control activities requires recent statistics in any region. This is usually achieved through the Population-Based
+
+© 2022 Indian Journal of Medical Research, published by Wolters Kluwer - Medknow for Director-General, Indian Council of Medical Research
+
+598
+
+[page 2]
+SATHISHKUMAR et al: CANCER INCIDENCE ESTIMATES FOR 2022 599
+
+Cancer Registries (PBCRs). Cancer is not a nationally notable disease in India. Thus, the data collection from PBCRs involves active retrospective data abstraction, laborious and a complex process of analysis and reporting. Trained registry staff typically go to different resource centers (hospitals, vital statistics departments and diagnostic laboratories) for collecting data on a standardized core form3. This delays the process of real-time reporting and bringing out the most recent cancer statistics. Globally, there is usually a lag of 2-4 yr between actual cancer registry data and the publication of results (e.g. US cancer registry, GLOBOCAN)3,4. Thus, providing estimates at periodic intervals is the best way for informing cancer prevention and control programmes. Hence, efforts to provide timely cancer estimates based on the recently available data for formulating appropriate cancer control measures are proposed5,6.
+
+In India, the systematic collection of data on cancer through the PBCRs and Hospital-Based Cancer Registries is in existence since 1981 under the National Cancer Registry Programme (NCRP), National Centre for Disease Informatics and Research (NCDIR) of the Indian Council of Medical Research (ICMR-NCDIR), Bengaluru.
+
+One of the primary objectives of NCRP is to generate reliable data on the magnitude and patterns of cancer in India and provide future estimates. Our previous publication estimated 1.39 million new (incident) cancer cases in the year 20205. The present article is aimed to provide detailed estimates of cancer incidence in India by sex, age groups and anatomical sites for the year 2022 and the projected rise in cases for 2025, using the same datasets and methodology5. In addition, five-year and broad age group-wise cancer estimates were also calculated for the year 2022. Noticeably, GLOBOCAN followed a similar approach for 2020 after publishing the 2018 cancer estimates1,7.
+
+Material & Methods
+
+The present study was carried out at ICMR- National Centre for Disease Informatics & Research, Bengaluru, Karnataka, India. The study used secondary data for analyses and was granted exemption from review approval by the Institutional Ethics Committee of ICMR-NCDIR (Ref: NCDIR/IEC/3060/2022).
+
+Data sources: NCRP reports 2020 described cancer incidence by sex, 16 age groups (0-4, 5-9, 10-14, 15-19, 20-24, 25-29, 30-34, 35-39, 40-44, 45-49, 50-54, 55-59, 60-64, 65-69, 70-74 and 75+; in yrs) and
+
+anatomical sites across the 28 PBCRs in India from the year 2012 to 20168. The anatomical sites follow the International Statistical Classification of Diseases and Related Health Problems (ICD-10, 10th revision)9. The population at risk was extracted from the Census of India, Registrar General and General Census Commissioner of India for the years 2001 and 2011 by State/Union Territory (UT) and sex10.
+
+Estimation of Cancer Incidence in India for 2022: Crude incidence rate (CR) per 100,000 was calculated by dividing the total number of cases by the total population. Age-specific incidence rate (ASIR) per 100,000 was derived by dividing the number of cancer cases by the total population in that particular age group. Age-adjusted rate (AAR) was the weighted average of ASIR and world standard population11. In the absence of any other competing cause of death, cumulative risk refers to the likelihood that a given individual will be diagnosed with cancer during his or her lifetime between the ages of 0 and 74 years. This was expressed as ‘1 in how many’ are likely to develop cancer during their lifetime.
+
+The PBCRs with a minimum three years’ data and incidence rate, consistent with previous years, were included for estimation. The coverage of PBCRs is varied across India, with full/less/no coverage among the States/UTs. The North-East (NE) region has better representativeness over the rest of India, with four NE States (Sikkim, Manipur, Mizoram and Tripura) having 100 per cent PBCR coverage and each NE State with at least one fully functional PBCR. Of the 28 PBCRs rural, urban and semi-urban distributions were one (3.5%), 12 (42.9%) and 15 (53.6%), respectively. There was no sampling method used in selecting PBCRs. The PBCRs of the respective State/region were used to differentiate between rural and urban settings wherever feasible. For example, Chennai and Dindigul PBCRs’ rates were used to describe Tamil Nadu State urban and rural rate, respectively12. Patiala PBCRs cover both urban and rural areas and have been used for the Punjab State8. For regions with less/no PBCR coverage, the pooled incidence rates (combination of rural and urban) were used for the rest of India except for Delhi, Punjab district, Maharashtra and the southern region.
+
+First, the representation of PBCRs by State/region wise was assigned for estimating cancer burden (Supplementary Table I). Then, the Indian States/UT-wise population by five-year age groups till 2022 were calculated using the difference distribution
+
+[page 3]
+600 INDIAN J MED RES, OCTOBER & NOVEMBER 2022
+
+method from the 2001 to 2011 census growth rate13. Thereafter, the ASIR of each specific anatomical site from 2012 to 2016 was applied to the estimated population to derive the number of cancer cases in India for 2022. Cancer estimates for each specific anatomical site were added to get the total estimate of all site cancer (ICD 10: C00-C97). The pooled age, sex- and site-specific incidence rates were computed using the population-weighted average of the rates from the PBCRs. The estimation of cancer incidence was done assuming that the 28 PBCRs represent the country with a constant incidence rate over time.
+
+The same process has been executed to estimate the cancer cases for the year 2025. The statistical analysis and graphs were generated using in-house software Population-Based Cancer Registry Data Management (PBCRDM) version 2.1 and Microsoft Excel.
+
+Results
+
+Table I presents the estimated cancer incidence, number of cases, crude rate and cumulative risk by sex and anatomical sites in India for the year 2022. The estimated number of cancer cases and crude incidence rate in India for the year 2022 was 14,61,427 (100.4 per 100,000), with a greater number of female cases 7,49,251 (105.4 per 100,000) estimated compared to that in males 7,12,176 (95.6 per 100,000). The estimated AAR for all sites of cancer in India would be 107.0 per 100,000. The leading five sites with the highest cancer burden in both sexes were organs of the digestive system (2,88,054), breast (2,21,757), genital system (2,18,319), oral cavity and pharynx (1,98,438) and respiratory system (1,43,062). The cumulative risk to develop cancer in his/her lifetime between 0 and 74 yr was one in every nine persons for all sites of cancer in both sexes, one in 67 for lung cancers in males and one in 29 for breast cancer in females.
+
+Fig. 1 presents the estimated top five leading sites of cancer; among males these were lung (10.6%), mouth (8.4%), prostate (6.1%), tongue (5.9%) and stomach (4.8%). The estimated top five leading sites of cancer among females included breast (28.8%), cervix (10.6%), ovary (6.2%), corpus uteri (3.7%) and lung (3.7%). Liver cancer (3.9%) was among the leading ten cancers in males and not in females, whereas thyroid (3.6%) and gallbladder (2.7%) cancers were in top ten among females but not in males.
+
+Table II provides gender disaggregated, estimated top five leading sites of cancer (%) in India by age group (0-14, 15-39, 40-64, 65+ age group) for the
+
+year 2022. In the childhood group (0-14 yr) lymphoid leukaemia is the leading site for both boys (29.3%) and girls (24.3%), followed by the brain nervous system (NS) (boys: 12.4% and girls: 14.3%). In the adolescent and young adult group (15-39 yr), among males, the leading sites are mouth (12.0%), tongue (8.8%), brain NS (7.0%), myeloid leukaemia (6.5%) and non-Hodgkin lymphoma (NHL) (5.9%); among females, breast (27.3%), thyroid (12.2%), ovary (7.3%), cervix (7.1%) and myeloid leukaemia (3.7%). In 40-64 years’ age group, among males, the leading sites included the lung (11.0%), mouth (10.9%) and tongue (7.3%). Among females, the leading sites were breast (33.0%), cervix (12.3%) and ovary (6.5%); this age group had a high incidence of cases in both males (3,41,230) and females (4,25,918). Above 65 yr of age, prostate (12.3%) was the second-leading site after lung (13.1%) in males. Above 40 yr of age, lung cancer was the top most common cancer among males while breast cancer topped in females.
+
+Fig. 2 presents the estimated cancer cases and ASIR by five-year age group and gender for India in 2022. The ASIR for all sites of cancer started increasing from 25 years of age in both males and females. However, the ASIR among females aged 25-59 yr was higher than in males. Above 60 yr, the male ASIR was higher than females and it peaked at 75+ yr with 710.6 per 100,000. While in females, the ASIR dropped to 451.7 per 100,000 at 75+ yr. The highest number of cancer cases were in the 60-64 yr age group (males: 1,06,296 and females: 1,05,139).
+
+Table III provides the estimated leading sites of cancer cases by different periods (2015, 2020 and 2025) for leading sites of cancer. While in males, all site - cancers are likely to increase to 7,63,575 in 2025 from 6,01,737 in 2015, in females all site - cancers are likely to increase to 8,06,218 in 2025 from 6,27,202 in 2015. The projected leading cancer cases of the lung and breast would be 81,219 and 2,32,832 among males and females, respectively, for the year 2025. Cancer cases considered together for all sites are expected to increase by 27.7 per cent from 2015 to 2025.
+
+Discussion
+
+In India, the incidence of cancer cases is likely to increase from 1.46 million in 2022 to 1.57 million in 2025. The national average for the year 2022 of crude rate of incidence per 100,000 is 100.4; for males, 95.6 and females, 105.4. Lung and breast cancers in males and females, respectively, remain to be the leading sites
+
+[page 6]
+SATHISHKUMAR et al: CANCER INCIDENCE ESTIMATES FOR 2022 603
+
+of cancer. Lymphoid leukaemia, followed by brain NS is the leading site of cancer in the childhood age group among both sexes. ASIR increased with increasing age and it was higher in the female reproductive age group (15-49 yr). Lung cancer was estimated to be 1,03,371 cases in 2022 and it featured in the top five leading sites for both males and females. The current estimates for cancer in India increased by five per cent (14,61,427 in 2022 compared to 13,92,179 in 2020)5.
+
+The NCRP, India, started with three PBCRs located at Bangalore, Mumbai and Chennai in 1982.
+
+Based on the data from the three PBCRs, the cancer burden in India was projected for the year 200114. With the expansion of PBCRs, cancer estimate updates were published based on available PBCRs5,15-18. Recently, GLOBOCAN estimated the cancer incidence for India for the year 2020 using ASIR from 27 PBCRs of 2012-2014 data and cancer incidence in five continents4,19. China had estimated the incidence for the year 2022, assuming that the ASIR in 2020 would continue to be constant20. The present study used recently available 28 PBCRs ASIR of 2012-2016
+
+[page 7]
+with a better representation of States to arrive at the projection. The decadal census of 2021 has been delayed due to the COVID-19 pandemic. Post-censal estimates of the 2001-2011 census growth rate were used for the population at risk in India10,13. The factors influencing population, such as fertility, mortality and migration, were not incorporated for estimation. NCRP estimate was 5.1 per cent higher than the GLOBOCAN
+
+for the year 20202. This difference could be attributable to the difference in methodology, use of recent data and assumptions.
+
+The PBCRs included in the analysis covered approximately 10 per cent of the population in India. Data from some of the populous States (e.g. Uttar Pradesh and Bihar) is not yet available for
+
+[page 8]
+analysis. India’s current NCRP coverage is 16.4 per cent, and the country’s urban and rural population coverage rates are 31.6 and 9.5 per cent, respectively. Furthermore, the rural component of PBCRs is not presented in the majority of States. It is therefore recommended that cancer registration be expanded to include a more representative population in each State of India for more reliable projections and to strengthen cancer control activities. Having cancer as a notifiable disease in the country will improve the coverage and provide a better representation as well. Time trends in the cancer incidence rate approach were not followed; rather we assumed the recent available incidence rate (constant) as a conservative approach for this estimation. The increase in cancer cases was attributable to the changes in population dynamics and its growth. India is expected to see an increase in the older age population, and especially the proportion of the population (>60 yr) is expected to increase from 8.6 per cent in 2011 to 9.7 per cent in 2022 (Supplementary Figure)10. There would be changes in estimated cancer incidence, which depends upon the risk factors, improvement in case findings, introduction of screening programmes and cancer detection and diagnosis techniques. The COVID-19 pandemic made an impact on the reduction in new cancer registration and delivery of oncology services in India, which was not considered for estimation21. As per the International Association of Cancer Registries/International Agency for Research on Cancer (IARC) standards, the PBCRs’ quality indicators were followed and published in CI5 volumes4.
+
+Hence, the approach of estimating incidence from mortality or survival was not attempted. Methodological characteristics for cancer estimations were presented from various sources (Supplementary Table II). The longer period (>25 yr) of data is available only from six (5-urban and 1-rural) out of 28 PBCRs. Due to the unavailability of a longer period of data from most of the PBCRs, statistical modelling techniques such as Age-Period-Cohort could not be included. There were several challenges to starting a PBCR in low- and middle-income countries. A sample of regional PBCRs or a series of regional PBCRs with 10 per cent of coverage would get considerable benefit for cancer control purposes22. In these circumstances, this is the best available cancer data in the country for estimation. GLOBOCAN, IARC has used the same PBCRs to estimate the burden for India and similarly for some of the neighbouring countries in the South Asia region19.
+
+A review on the burden of cancer in India attributed the increases to improved cancer diagnostics, cancer data capture and continuing epidemiologic transition23. Tobacco-related/lifestyle/ageing-related cancer incidence rate has increased over time for the tongue, mouth, colon, rectum, liver, lung, breast, corpus uteri, ovary, thyroid, prostate, gallbladder, pancreas, kidney, urinary bladder, brain, NHL and lymphoid leukaemia. Meanwhile, a decrease in cancer incidence rate was observed for the hypopharynx, oesophagus, stomach and cervix24-26. Alcohol use (30.1%) was the leading attributable risk factor for pharyngeal cancer related Disability Adjusted Life Years (DALYs). Tobacco use and air pollution (43% each) were the attributable risk factors for lung cancer DALYs, whereas dietary factors (43.2%) were attributable to colorectal cancer27.
+
+Mortality data were incomplete due to poor coverage of the Civil Registration System, and there are certain limitations in getting cancer as the cause of death. The collection of accurate mortality data has been a big challenge and its quality varies across the PBCRs.
+
+Globally, half of the cancer burden was seen in the 65+ age group, while it is one-third of cancer in
+
+[page 9]
+606 INDIAN J MED RES, OCTOBER & NOVEMBER 2022
+
+India2. However, half of the estimated cancer burden is in the 40-64 yr age group in India. The childhood cancer burden accounts for three per cent of boys and 1.8 per cent of girls in the age group of 0-14 yr. The rural population of India reported a lower childhood cancer incidence rate that could be attributed to under-reporting28,29. A study on adolescent and young adult cancers showed a significant increase in the incidence among males observed over time30. The incidence of cancer cases is estimated to increase to 12.8 per cent in 2025 compared to 2020. A recent publication from NCRP projected the burden of cancer to 29.8 million DALYs by 2025 in India31.
+
+In summary, the cancer incidence burden is continuing to increase in India. Among the top five cancers in females, breast cancer was found to be the highest, followed by three female genital organs cervix, ovary and corpus uteri. Among males, three sites; lung, mouth and tongue were limited with tobacco-related cancers. A preventable measure needs to be taken for reducing the future burden of cancer. The new estimates are helpful for cancer prevention and control activities through the intervention of early detection, risk reduction and management in India. Appropriate research is, however, needed to delve deeper into the reasons of cancer burden and provide affordable solutions.
+
+Acknowledgment: The authors acknowledge the contribution of the Population-Based Cancer Registries under the National Cancer Registry Programme contributed data.
+
+Financial support & sponsorship: None.
+
+Conflicts of Interest: None.

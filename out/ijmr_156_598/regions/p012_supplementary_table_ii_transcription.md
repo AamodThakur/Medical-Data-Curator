@@ -1,0 +1,9 @@
+| Characteristics | GLOBOCAN¹,² | GBD²⁷ | NCRP |
+|-----------------|-------------|-------|------|
+| Data sources | PBCRs (27) from the NCRP 2012-2014 and Dindigul, Mansa, Sangrur PBCRs incidence data | PBCRs (42) and Sample Registration System, cause of death data from India. Cancer registry data were used as the gold standard | PBCRs (28) from the NCRP, 2020 report of 2012-2016 and Dindigul PBCR incidence data |
+| Population estimates | North East States, India’s rural and urban population derived from United Nation and Census of India, 2011 | Not mentioned | State wise population estimation based on Census of India, 2011 |
+| Exclusion Method | Hospital-Based Cancer Registry Weighted average of the most recent local rates applied to 2020 population | Hospital-Based Cancer Registry Mortality estimates arrived by multiplying incidence with modelled mortality-incidence ratio The estimation of cancer incidence is based on registry data from India | Hospital-Based Cancer Registry Weighted average of the most recent local rates (2012-2016) applied to 2022 population |
+| Cancer measure | Age specific incidence rate by site, sex and age | Mortality data from vital registration used as base to calculate the different measures | Age-specific incidence rate by site, sex and age |
+| Outcome | Incidence and rates for India | Cancer mortality, incidence and DALY’s by State/India | Incidence and rates for India |
+
+GLOBOCAN, Global Cancer Observatory; GBD, Global Burden of Disease; PBCR, Population-Based Cancer Registry; NCRP, National Cancer Registry Programme; DALY, Disability-Adjusted Life Years

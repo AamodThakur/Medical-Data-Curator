@@ -1,0 +1,55 @@
+{
+ "records_raw": 956,
+ "records_unique": 937,
+ "sources": [
+  "ijmr_156_598"
+ ],
+ "metrics": {
+  "cases": 307,
+  "aar": 188,
+  "crude_rate": 157,
+  "cumulative_risk": 155,
+  "percent_of_all_cancers": 114,
+  "percent_change": 2,
+  "population_coverage": 2,
+  "proportion_over_60": 2,
+  "childhood_cancer_burden_percent": 2,
+  "urban_population_coverage": 1,
+  "rural_population_coverage": 1,
+  "attributable_risk_alcohol_dalys": 1,
+  "attributable_risk_tobacco_dalys": 1,
+  "attributable_risk_air_pollution_dalys": 1,
+  "attributable_risk_dietary_factors_dalys": 1,
+  "increase_incidence": 1,
+  "daly": 1
+ },
+ "sites": 83,
+ "by_sex": {
+  "female": 350,
+  "male": 342,
+  "both": 233,
+  "(unset)": 12
+ },
+ "by_source_ref": {
+  "Table I (p4": 340,
+  "Table I (contd.) (p5": 268,
+  "Table II (p7": 112,
+  "Fig 2 (p6": 64,
+  "body text chunk 3/5": 52,
+  "Table III (p8": 42,
+  "Fig 1 (p6": 20,
+  "body text chunk 2/5": 15,
+  "body text chunk 4/5": 14,
+  "body text chunk 1/5": 10
+ },
+ "per_source": {
+  "ijmr_156_598": {
+   "regions": 8,
+   "text_chars": 20482,
+   "records": 956,
+   "tokens": 161723,
+   "calls": 27,
+   "seconds": 756.2
+  }
+ }
+}

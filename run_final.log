@@ -1,0 +1,49 @@
+text  : OK  openai/gpt-oss-120b @ http://127.0.0.1:8101/v1
+vision: OK  Qwen/Qwen3-VL-32B-Instruct @ http://127.0.0.1:8102/v1
+Consider using the pymupdf_layout package for a greatly improved page layout analysis.
+
+=== ijmr_156_598  (12 pages)
+    title: Cancer incidence estimates for 2022 & projection for 2025: Result from National Cancer Registry Prog
+    text : 20,482 chars
+    regions: 8
+      p004_table_i                       table   1996x1512px p4 +csv Table I. Estimated number, incidence rate and cumulative r
+      p005_table_i_contd                 table   1997x1335px p5 +csv Table I. Estimated number, incidence rate and cumulative r
+      p006_fig_1                         figure  2000x1679px p6     Fig. 1. Estimated proportion of top 10 leading sites of ca
+      p006_fig_2                         figure  1999x1233px p6 +csv Fig. 2. Estimated age-wise number and incidence rate for a
+      p007_table_ii                      table   2000x2184px p7 +csv Table II. The estimated top five leading sites of cancer (
+      p008_table_iii                     table   1999x732px p8 +csv Table III. Estimated trends in number of cancer cases for 
+      p011_supplementary_table_i         table   1999x2287px p11 +csv Supplementary Table I. State/region wise representation of
+      p012_supplementary_table_ii        table   1998x1248px p12 +csv Supplementary Table II. Differences in burden estimation m
+    [text] 5 chunk(s)
+      chunk 1/5:   10 records  ok
+      chunk 2/5:   15 records  ok
+      chunk 3/5:   56 records  ok
+      chunk 4/5:   14 records  ok
+      chunk 5/5:    0 records  ok
+    [vlm] Table I: 3818ch transcription -> 3 text-model call(s)
+    [llm] Table I (p4, table), transcription lines 21-32: 3 of 12 rows incomplete -> re-asking those rows
+      Table I           355 records  (3818ch transcription, 5 call(s))
+    [vlm] Table I (contd.): 3146ch transcription -> 4 text-model call(s)
+      Table I (contd.)  268 records  (3146ch transcription, 5 call(s))
+      Fig 1              20 records  (659ch transcription, 2 call(s))
+      Fig 2              64 records  (2807ch transcription, 2 call(s))
+      Table II          112 records  (2170ch transcription, 2 call(s))
+      Table III          42 records  (853ch transcription, 2 call(s))
+      Supplementary Table I    0 records  (1893ch transcription, 2 call(s))
+      Supplementary Table II    0 records  (1610ch transcription, 2 call(s))
+    -> 956 records, 27 calls, 161,723 tokens, 756.2s
+
+=== dataset: 956 raw -> 937 unique records, 83 sites, 17 metrics
+    out/dataset/cancer_dataset.csv
+      cases                        307
+      aar                          188
+      crude_rate                   157
+      cumulative_risk              155
+      percent_of_all_cancers       114
+      percent_change               2
+      population_coverage          2
+      proportion_over_60           2
+      childhood_cancer_burden_percent 2
+      urban_population_coverage    1
+      rural_population_coverage    1
+      attributable_risk_alcohol_dalys 1

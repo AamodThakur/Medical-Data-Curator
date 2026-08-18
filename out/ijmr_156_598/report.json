@@ -1,0 +1,133 @@
+{
+ "source_id": "ijmr_156_598",
+ "title": "Cancer incidence estimates for 2022 & projection for 2025: Result from National Cancer Registry Programme, India",
+ "url": "https://ijmr.org.in/cancer-incidence-estimates-for-2022-projection-for-2025-result-from-national-cancer-registry-programme-india/",
+ "pdf": "/fsx/aamod.thakur/Work_Notebook_1/Project_9_Medical/PDF_To_Dataset/pdfs/IJMR-156-598.pdf",
+ "regions": 8,
+ "text_chars": 20482,
+ "records": 956,
+ "tokens": 161723,
+ "calls": 27,
+ "seconds": 756.2,
+ "regions_detail": [
+  {
+   "id": "p004_table_i",
+   "page": 4,
+   "kind": "table",
+   "label": "Table I",
+   "caption": "Table I. Estimated number, incidence rate and cumulative risk for all cancer sites in India by sex\u20112022",
+   "detectors": [
+    "drawing",
+    "table"
+   ],
+   "px": [
+    1996,
+    1512
+   ]
+  },
+  {
+   "id": "p005_table_i_contd",
+   "page": 5,
+   "kind": "table",
+   "label": "Table I (contd.)",
+   "caption": "Table I. Estimated number, incidence rate and cumulative risk for all cancer sites in India by sex\u20112022",
+   "detectors": [
+    "drawing",
+    "table"
+   ],
+   "px": [
+    1997,
+    1335
+   ]
+  },
+  {
+   "id": "p006_fig_1",
+   "page": 6,
+   "kind": "figure",
+   "label": "Fig 1",
+   "caption": "Fig. 1. Estimated proportion of top 10 leading sites of cancer in India by sex \u2013 2022.",
+   "detectors": [
+    "drawing"
+   ],
+   "px": [
+    2000,
+    1679
+   ]
+  },
+  {
+   "id": "p006_fig_2",
+   "page": 6,
+   "kind": "figure",
+   "label": "Fig 2",
+   "caption": "Fig. 2. Estimated age-wise number and incidence rate for all sites of cancer by sex \u2013 2022.",
+   "detectors": [
+    "drawing",
+    "table"
+   ],
+   "px": [
+    1999,
+    1233
+   ]
+  },
+  {
+   "id": "p007_table_ii",
+   "page": 7,
+   "kind": "table",
+   "label": "Table II",
+   "caption": "Table II. The estimated top five leading sites of cancer (number and proportion) in India by age group (0\u201114, 15\u201139, 40\u201164, 65+ age group) and sex for the year 2022",
+   "detectors": [
+    "drawing",
+    "table"
+   ],
+   "px": [
+    2000,
+    2184
+   ]
+  },
+  {
+   "id": "p008_table_iii",
+   "page": 8,
+   "kind": "table",
+   "label": "Table III",
+   "caption": "Table III. Estimated trends in number of cancer cases for the leading sites (ICD\u201110 codes) in India in 2015, 2020 and 2025",
+   "detectors": [
+    "drawing",
+    "table"
+   ],
+   "px": [
+    1999,
+    732
+   ]
+  },
+  {
+   "id": "p011_supplementary_table_i",
+   "page": 11,
+   "kind": "table",
+   "label": "Supplementary Table I",
+   "caption": "Supplementary Table I. State/region wise representation of Population\u2011Based Cancer Registry in India",
+   "detectors": [
+    "drawing",
+    "table"
+   ],
+   "px": [
+    1999,
+    2287
+   ]
+  },
+  {
+   "id": "p012_supplementary_table_ii",
+   "page": 12,
+   "kind": "table",
+   "label": "Supplementary Table II",
+   "caption": "Supplementary Table II. Differences in burden estimation methods for India by selected sources",
+   "detectors": [
+    "drawing",
+    "table"
+   ],
+   "px": [
+    1998,
+    1248
+   ]
+  }
+ ]
+}
