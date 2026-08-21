@@ -18,8 +18,8 @@ PY=/fsx/aamod.thakur/Software/pip_env/bin/python
 cd /fsx/aamod.thakur/Work_Notebook_1/Project_9_Medical/PDF_To_Dataset
 
 # 1. models: text on 8101, vision on 8102 (~6 min cold start)
-../Cancer_Dataset_Generation/serve_local.sh start
-../Cancer_Dataset_Generation/serve_local.sh status     # both must say UP
+serve_local.sh start
+serve_local.sh status     # both must say UP
 
 # 2. get a PDF (already done for the IJMR paper)
 $PY fetch_pdf.py "https://ijmr.org.in/content/175/2022/156/4-5/pdf/IJMR-156-598.pdf"
@@ -28,7 +28,7 @@ $PY fetch_pdf.py "https://ijmr.org.in/content/175/2022/156/4-5/pdf/IJMR-156-598.
 $PY pdf2dataset.py pdfs/IJMR-156-598.pdf
 
 # 4. when finished, free the GPUs
-../Cancer_Dataset_Generation/serve_local.sh stop
+serve_local.sh stop
 ```
 
 Result: `out/dataset/cancer_dataset.csv`.
